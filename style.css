@@ -1,0 +1,17 @@
+body{
+    background-image: url("moriokaeki.jpg");
+    background-size: cover;
+    margin: 0;
+    height: 100vh;           /* 画面の高さいっぱい */
+    display: flex;
+    justify-content: center; /* 横中央 */
+    align-items: center;     /* 縦中央 */
+    flex-direction: column;  /* ボタンと結果を縦並び */
+    color: aliceblue;
+}
+.button{
+    font-size: 50px;
+}
+#weather{
+    font-size: 50px;
+}
